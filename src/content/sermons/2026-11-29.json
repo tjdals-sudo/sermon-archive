@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "title": "설교 제목 (원고에 있으면 그대로)",
+  "preacher": "오성민 전도사",
+  "scriptureRef": "본문 구절 (예: 요한복음 3:16-21)",
+  "scriptureUrl": "https://www.bible.com/ko/bible/88/LUK.2",
+  "summary": "3~4문장 요약. 담백하게.",
+  "keyPoints": [
+    "핵심 포인트 3~5개",
+    "각 항목은 한 문장",
+    "..."
+  ],
+  "files": {
+    "slides": [
+      "/files/2026-11-29/slide-01.jpg",
+      "/files/2026-11-29/slide-02.jpg",
+      "/files/2026-11-29/slide-03.jpg",
+      "/files/2026-11-29/slide-04.jpg",
+      "/files/2026-11-29/slide-05.jpg",
+      "/files/2026-11-29/slide-06.jpg",
+      "/files/2026-11-29/slide-07.jpg",
+      "/files/2026-11-29/slide-08.jpg",
+      "/files/2026-11-29/slide-09.jpg",
+      "/files/2026-11-29/slide-10.jpg",
+      "/files/2026-11-29/slide-11.jpg"
+    ],
+    "pdf": null,
+    "ppt": null,
+    "thumb": "/files/2026-11-29/slide-01.jpg"
+  },
+  "pptAccess": "view",
+  "series": null,
+  "tags": [],
+  "youtube": null,
+  "status": "published",
+  "publishedAt": "2026-12-10T14:56:19.631Z"
+}
